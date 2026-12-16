@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-import { DB_NAME } from "../constans";
+import { DB_NAME } from "../constans.js";
 
 //db is in another continent that why async
 const connectDB=async () => {
